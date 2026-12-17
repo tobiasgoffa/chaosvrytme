@@ -615,6 +615,12 @@ li:hover::before {
     display: inline-block;
 }
 
+.track-duration {
+    margin-left: auto;
+    color: var(--green);
+    font-variant-numeric: tabular-nums;
+}
+
 .tracklist li::before {
     transition: var(--transition);
 }
